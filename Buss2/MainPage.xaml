@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Buss2.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout>
+            <HorizontalStackLayout x:Key="SeatRow">
+                <VerticalStackLayout
+                    Padding="15"
+                    Spacing="10">
+                    <Label Text="Seat One"/>
+                    <Label x:Name="SeatOneOccu" Text="Empty"/>
+                    <Button
+                        x:Name="SeatOneBtn"
+                        Text="Add/Remove"
+                        Clicked="SeatBtn_Clicked"/>
+                </VerticalStackLayout>
+            </HorizontalStackLayout>
+            
+            <Label
+                x:Name="InfoText"
+                Text = "No Info"/>
+
+            <Button
+                x:Name="CounterBtn"
+                Text="Click me" 
+                SemanticProperties.Hint="Counts the number of times you click"
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Fill" />
+            
+            <Button 
+                x:Name="PopupButton"
+                Text="Open Popup"
+                Clicked="OnPopupButtonClicked"
+                HorizontalOptions="Fill" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
